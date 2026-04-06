@@ -1,0 +1,22 @@
+body {
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.neon {
+    color: white;
+    padding: 250px;
+    text-align: center;
+
+}
+
+.neon-red {
+    color: #FFFFFF;
+    text-shadow: 0 0 5px #FFF, 0 0 10px #FFF, 0 0 15px #ffffff, 0 0 20px #e53815,
+        0 0 30px #e53f15, 0 0 40px #e53815,
+        0 0 55px #e53815, 0 0 75px #e53815;
+    padding: 250px;
+    text-align: center;
+}
